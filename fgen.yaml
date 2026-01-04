@@ -1,0 +1,18 @@
+  # exclude:
+    # - "**/add*.png"  # Loại bỏ tất cả các file PNG có tiền tố "add" trong bất kỳ thư mục nào.
+    # - "**_*"         # Loại bỏ tất cả các file và thư mục có dấu gạch dưới trong tên.
+
+  # Include: Bao gồm các file ảnh PNG bắt đầu bằng "a" và bất kỳ file hoặc thư mục nào
+  # bắt đầu bằng "b" hoặc "c".
+  # include:
+  #   - "**/a*.png"    # Bao gồm tất cả các file PNG có tiền tố "a" trong bất kỳ thư mục nào.
+  #   - "**/b*"        # Bao gồm tất cả các file và thư mục bắt đầu bằng "b".
+  #   - "**/c*"        # Bao gồm tất cả các file và thư mục bắt đầu bằng "c".
+
+  watch: true   
+
+  preview: false
+
+
+  output: lib/config/resource.dart  
+
